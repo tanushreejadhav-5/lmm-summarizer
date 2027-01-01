@@ -1,13 +1,12 @@
-FlashLight, an ongoing mature BL manhwa written
-and illustrated by Yangma and published on Lezhin Comics since 2024, 
-is a showbiz drama centered on Aaron Hunter, an acclaimed, award-winning actor 
-who seemingly has everything—fame, talent, and good looks—yet suffers from debilitating 
-insomnia. The only thing capable of helping Aaron sleep is a single song performed by a
-mysterious, lesser-known musician named Yujin Hart. When Aaron finally tracks Yujin down, 
-he attempts to strike a deal to get him to write and record a new song, setting off a 
-tense, transactional dynamic that quickly grows far more complicated. Known for its polished, 
-expressive artwork and intense chemistry between its leads,
-the series blends the glamorous surface of the entertainment industry
-with darker psychological undertones as Aaron and Yujin’s entangled 
-relationship forces both of their hidden past traumas into the light.git init
-git status
+Domestic animals are species that have been selectively bred and tamed 
+over thousands of years to live alongside humans and depend on them for care. 
+They play a vital role in everyday life, serving a wide range of purposes 
+from companionship to agriculture. 
+Pets such as dogs and cats offer loyalty, emotional support, 
+and protection, while livestock like cows, sheep, goats, 
+and chickens provide essential resources including milk, wool, eggs, and meat.
+Working animals, such as horses, oxen, and donkeys, 
+have also historically assisted humans with farming, 
+transportation, and heavy labor. Through this long-standing partnership, 
+domestic animals have become an indispensable part of human society, 
+enriching both our livelihoods and our daily lives.
